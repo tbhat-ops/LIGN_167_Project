@@ -1,0 +1,40 @@
+key,tokenizer,contrast,version,reference,change_pct,change_lo,change_hi
+kannada_bert,kannada-bert,lexicon-sampled vs human spellings,lexicon,human,0.063956144358146,-0.39923556611728417,0.527297922595027
+kannada_bert,kannada-bert,deterministic ASCII vs human spellings,ascii,human,1.4412973960712616,0.8869541753635968,2.0102086081243087
+kannada_bert,kannada-bert,ISO 15919 diacritics vs ASCII,iso,ascii,-28.486185854855783,-29.482949961636674,-27.49073753538469
+muril,MuRIL,lexicon-sampled vs human spellings,lexicon,human,0.063956144358146,-0.39923556611728417,0.527297922595027
+muril,MuRIL,deterministic ASCII vs human spellings,ascii,human,1.4412973960712616,0.8869541753635968,2.0102086081243087
+muril,MuRIL,ISO 15919 diacritics vs ASCII,iso,ascii,-28.486185854855783,-29.482949961636674,-27.49073753538469
+indicbert2,IndicBERT v2,lexicon-sampled vs human spellings,lexicon,human,2.2694524495677326,1.832729553200907,2.701082430309021
+indicbert2,IndicBERT v2,deterministic ASCII vs human spellings,ascii,human,4.836695485110476,4.32998926658168,5.331356586372404
+indicbert2,IndicBERT v2,ISO 15919 diacritics vs ASCII,iso,ascii,58.3360058642965,57.502672334617124,59.17908837177257
+xlmr,XLM-R,lexicon-sampled vs human spellings,lexicon,human,-2.473890076212748,-2.7944108137530788,-2.144717467483259
+xlmr,XLM-R,deterministic ASCII vs human spellings,ascii,human,-4.548570506875283,-4.901134323563072,-4.189264795787673
+xlmr,XLM-R,ISO 15919 diacritics vs ASCII,iso,ascii,39.16184360610029,38.57585329427637,39.73827559753778
+mbert,mBERT,lexicon-sampled vs human spellings,lexicon,human,-2.208560581240726,-2.536559546608508,-1.8890563341067645
+mbert,mBERT,deterministic ASCII vs human spellings,ascii,human,-4.232110852011028,-4.587083882554932,-3.8790085233783356
+mbert,mBERT,ISO 15919 diacritics vs ASCII,iso,ascii,12.889139315396525,11.877656082983945,13.866720461768889
+sarvam1,Sarvam-1,lexicon-sampled vs human spellings,lexicon,human,-1.395054790671535,-1.6723378372083042,-1.107875973710315
+sarvam1,Sarvam-1,deterministic ASCII vs human spellings,ascii,human,-2.645406012924978,-2.971219992949037,-2.3100332387194666
+sarvam1,Sarvam-1,ISO 15919 diacritics vs ASCII,iso,ascii,75.39143108648283,74.45969460296446,76.30564710210098
+ambari,Ambari-7B v0.1,lexicon-sampled vs human spellings,lexicon,human,-1.197180779237883,-1.493796896727384,-0.8986554811046821
+ambari,Ambari-7B v0.1,deterministic ASCII vs human spellings,ascii,human,-2.98224813094885,-3.3311288465797895,-2.632471602036812
+ambari,Ambari-7B v0.1,ISO 15919 diacritics vs ASCII,iso,ascii,33.13417635576678,32.63641441603544,33.616285676484516
+ambari_v02,Ambari-7B v0.2,lexicon-sampled vs human spellings,lexicon,human,-1.2931172277101166,-1.5872648507881837,-1.000615319964071
+ambari_v02,Ambari-7B v0.2,deterministic ASCII vs human spellings,ascii,human,-3.1472779003228757,-3.4808592147195228,-2.8058629411846114
+ambari_v02,Ambari-7B v0.2,ISO 15919 diacritics vs ASCII,iso,ascii,42.729358176687086,42.09472236280503,43.350202459730205
+kanllama,Kan-LLaMA,lexicon-sampled vs human spellings,lexicon,human,-1.2541655038823318,-1.5543356165242495,-0.9531070034752065
+kanllama,Kan-LLaMA,deterministic ASCII vs human spellings,ascii,human,-3.114073247205218,-3.46358725480701,-2.764900257267322
+kanllama,Kan-LLaMA,ISO 15919 diacritics vs ASCII,iso,ascii,43.72077261945104,43.08261514919896,44.34677482280014
+llama2,Llama-2,lexicon-sampled vs human spellings,lexicon,human,-1.2931172277101166,-1.5872648507881837,-1.000615319964071
+llama2,Llama-2,deterministic ASCII vs human spellings,ascii,human,-3.1472779003228757,-3.4808592147195228,-2.8058629411846114
+llama2,Llama-2,ISO 15919 diacritics vs ASCII,iso,ascii,42.729358176687086,42.09472236280503,43.350202459730205
+bloom,BLOOM,lexicon-sampled vs human spellings,lexicon,human,-1.507958670762355,-1.8335515660845458,-1.1767196245793365
+bloom,BLOOM,deterministic ASCII vs human spellings,ascii,human,-3.2542120450525958,-3.623297140012438,-2.8798026709712765
+bloom,BLOOM,ISO 15919 diacritics vs ASCII,iso,ascii,34.27174937941386,33.747527966731084,34.798141651671365
+gpt4,GPT-4 (cl100k),lexicon-sampled vs human spellings,lexicon,human,-1.0232574272880157,-1.3304154770835463,-0.7085843312690687
+gpt4,GPT-4 (cl100k),deterministic ASCII vs human spellings,ascii,human,-2.4107251253056794,-2.7627730121647875,-2.0529032795867708
+gpt4,GPT-4 (cl100k),ISO 15919 diacritics vs ASCII,iso,ascii,73.8186212657058,72.75155624974794,74.88307845354989
+gpt4o,GPT-4o (o200k),lexicon-sampled vs human spellings,lexicon,human,-1.5243902439024404,-1.8432468834107651,-1.1884713194747043
+gpt4o,GPT-4o (o200k),deterministic ASCII vs human spellings,ascii,human,-2.8304484657749818,-3.199384485459278,-2.4621173999699986
+gpt4o,GPT-4o (o200k),ISO 15919 diacritics vs ASCII,iso,ascii,46.43630695734904,45.75845244883276,47.10895914169462

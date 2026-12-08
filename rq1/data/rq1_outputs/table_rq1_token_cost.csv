@@ -1,0 +1,12 @@
+Group,Tokenizer,Vocab,Kannada entries,Tok/word: Native script,Tok/word: Human romanized (Dakshina),Tok/word: Deterministic (ISO 15919),Tok/word: Deterministic (ASCII),Tok/word: Lexicon-sampled,Ratio human/native [95% CI],Byte-fallback % (native),UNK % (native)
+Indic multilingual,MuRIL (= kannada-bert),"197,258","14,820",1.76,2.70,1.96,2.74,2.70,"1.53 [1.51, 1.55]",0.0,0.0
+Indic multilingual,IndicBERT v2,"250,000","15,695",1.79,2.57,4.26,2.69,2.62,"1.44 [1.42, 1.45]",0.0,0.0
+General multilingual,XLM-R,"250,002","2,773",2.56,3.06,4.06,2.92,2.98,"1.19 [1.18, 1.21]",0.0,0.0
+General multilingual,mBERT,"119,547",653,3.90,3.20,3.46,3.06,3.13,"0.82 [0.81, 0.83]",0.0,0.0
+Indic causal,Sarvam-1,"68,096","5,693",2.26,4.39,7.49,4.27,4.33,"1.94 [1.92, 1.96]",1.4,0.0
+Kannada+English causal,Ambari-7B v0.1,"49,600","15,852",2.45,3.74,4.83,3.63,3.70,"1.53 [1.51, 1.54]",0.0,0.0
+Kannada+English causal,Kan-LLaMA,"49,420","15,684",2.58,3.76,5.23,3.64,3.71,"1.45 [1.44, 1.47]",0.0,0.0
+Baselines,BLOOM,"250,680","6,504",2.11,3.31,4.30,3.20,3.26,"1.57 [1.55, 1.59]",0.2,0.0
+Baselines,GPT-4o (o200k),"200,000","1,309",3.19,3.13,4.46,3.05,3.09,"0.98 [0.97, 0.99]",1.5,0.0
+Baselines,GPT-4 (cl100k),"100,261",0,14.76,3.56,6.03,3.47,3.52,"0.24 [0.24, 0.24]",100.0,0.0
+Baselines,Llama-2 (= Ambari-7B v0.2),"32,000",2,20.77,3.86,5.33,3.74,3.81,"0.19 [0.18, 0.19]",89.5,0.0

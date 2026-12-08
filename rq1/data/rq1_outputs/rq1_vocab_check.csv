@@ -1,0 +1,14 @@
+key,tokenizer,vocab_size,kannada_entries
+kannada_bert,kannada-bert,197285,14820
+muril,MuRIL,197258,14820
+indicbert2,IndicBERT v2,250000,15695
+xlmr,XLM-R,250002,2773
+mbert,mBERT,119547,653
+sarvam1,Sarvam-1,68096,5693
+ambari,Ambari-7B v0.1,49600,15852
+ambari_v02,Ambari-7B v0.2,32000,2
+kanllama,Kan-LLaMA,49420,15684
+llama2,Llama-2,32000,2
+bloom,BLOOM,250680,6504
+gpt4,GPT-4 (cl100k),100261,0
+gpt4o,GPT-4o (o200k),200000,1309

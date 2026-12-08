@@ -1,0 +1,34 @@
+row,tokenizer,native,human,iso,ascii,lexicon
+0,MuRIL (= kannada-bert),ದೃಷ್ಟಿಯಿಂದ,drushti | yin | da,[UNK],dr | sti | yi | m | da,drushti | yin | da
+0,IndicBERT v2,ದೃಷ್ಟಿಯಿಂದ,drusht | iyinda,dr | ̥ | ṣ | ṭ | iy | i | ṁ | da,dr | st | iy | im | da,drusht | iyinda
+0,XLM-R,▁ | ದೃಷ್ಟಿ | ಯಿಂದ,dru | shti | yin | da,dr | ̥ | ṣṭ | i | yi | ṁ | da,dr | sti | yim | da,dru | shti | yin | da
+0,mBERT,ದ | ೃ | ಷ್ಟ | ಿಯ | ಿಂದ,dr | ush | ti | yin | da,[UNK],dr | sti | yi | mda,dr | ush | ti | yin | da
+0,Sarvam-1,ದೃಷ್ಟಿಯಿಂದ,dr | ush | ti | y | ind | a,dr | ̥(2 bytes) | ṣ(3 bytes) | ṭ(3 bytes) | iy | i | ṁ(3 bytes) | da,dr | st | iy | im | da,dr | ush | ti | y | ind | a
+0,Ambari-7B v0.1,ದ | ೃಷ್ಟ | ಿಯ | ಿಂದ,dr | us | ht | iy | inda,dr | ̥ | ṣ | ṭ | iy | i | ṁ | da,dr | st | iy | im | da,dr | us | ht | iy | inda
+0,Kan-LLaMA,ದೃಷ್ಟಿಯಿಂದ,dr | us | ht | iy | inda,dr | ̥ | ṣ | ṭ | iy | i | ṁ(3 bytes) | da,dr | st | iy | im | da,dr | us | ht | iy | inda
+0,BLOOM,ದೃಷ್ಟ | ಿಯಿಂದ,dr | us | ht | iy | inda,dr | ̥ | ṣ | ṭ | iyi | ṁ | da,dr | st | iy | im | da,dr | us | ht | iy | inda
+0,GPT-4o (o200k),ದ | ೃ | ಷ್ಟ | ಿಯಿಂದ,dr | us | ht | iy | inda,dr | ̥(2 bytes) | ṣ | ṭ | iyi | ṁ | da,dr | st | iyim | da,dr | us | ht | iy | inda
+0,GPT-4 (cl100k),ದ(2 bytes) | ೃ(2 bytes) | ಷ(2 bytes) | ್(2 bytes) | ಟ(2 bytes) | ಿ(2 bytes) | ಯ(2 bytes) | ಿ(2 bytes) | ಂ(2 bytes) | ದ(2 bytes),dr | us | ht | iy | inda,dr | ̥(2 bytes) | ṣ(3 bytes) | ṭ(3 bytes) | iy | i | ṁ(3 bytes) | da,dr | st | iy | im | da,dr | us | ht | iy | inda
+0,Llama-2 (= Ambari-7B v0.2),▁ | ದ(3 bytes) | ೃ(3 bytes) | ಷ(3 bytes) | ್ | ಟ(3 bytes) | ಿ(3 bytes) | ಯ(3 bytes) | ಿ(3 bytes) | ಂ(3 bytes) | ದ(3 bytes),dr | us | ht | iy | inda,dr | ̥ | ṣ | ṭ | iy | i | ṁ(3 bytes) | da,dr | st | iy | im | da,dr | us | ht | iy | inda
+1,MuRIL (= kannada-bert),ಭಾಗದಲ್ಲಿ,bhaag | adalli,b | h | ā | gada | lli,bhaga | dalli,bhaga | dalli
+1,IndicBERT v2,ಭಾಗದಲ್ಲಿ,bhaag | adalli,bh | ā | gad | alli,bhag | adalli,bhag | adalli
+1,XLM-R,ಭಾಗ | ದಲ್ಲಿ,bha | a | gada | lli,bh | ā | gada | lli,bha | gada | lli,bha | gada | lli
+1,mBERT,ಭ | ಾಗದಲ್ಲಿ,b | haa | gada | lli,b | h | ā | gada | lli,b | haga | dal | li,b | haga | dal | li
+1,Sarvam-1,ಭಾಗದಲ್ಲಿ,b | ha | ag | ad | all | i,b | h | ā(2 bytes) | g | ad | all | i,b | h | ag | ad | all | i,b | h | ag | ad | all | i
+1,Ambari-7B v0.1,ಭಾಗದಲ್ಲಿ,bha | ag | ad | alli,b | h | ā | g | ad | alli,b | h | ag | ad | alli,b | h | ag | ad | alli
+1,Kan-LLaMA,ಭಾಗದಲ್ಲಿ,▁ | bha | ag | ad | alli,▁ | bh | ā | g | ad | alli,▁ | bha | g | ad | alli,▁ | bha | g | ad | alli
+1,BLOOM,ಭಾಗದಲ್ಲಿ,b | ha | agad | alli,bh | ā | gad | alli,bh | agad | alli,bh | agad | alli
+1,GPT-4o (o200k),ಭ | ಾಗ | ದಲ್ಲಿ,bha | agad | alli,bh | ā | gad | alli,bh | agad | alli,bh | agad | alli
+1,GPT-4 (cl100k),ಭ(2 bytes) | ಾ(2 bytes) | ಗ(2 bytes) | ದ(2 bytes) | ಲ(2 bytes) | ್(2 bytes) | ಲ(2 bytes) | ಿ(2 bytes),b | ha | ag | ad | alli,bh | ā | g | ad | alli,bh | ag | ad | alli,bh | ag | ad | alli
+1,Llama-2 (= Ambari-7B v0.2),▁ | ಭ(3 bytes) | ಾ(3 bytes) | ಗ(3 bytes) | ದ(3 bytes) | ಲ(3 bytes) | ್ | ಲ(3 bytes) | ಿ(3 bytes),b | ha | ag | adal | li,b | h | ā | g | adal | li,b | h | ag | adal | li,b | h | ag | adal | li
+2,MuRIL (= kannada-bert),ಅಂತಾರಾಷ್ಟ್ರೀಯ,ant | aara | ash | tree | ya,[UNK],am | tara | stri | ya,antar | ash | triya
+2,IndicBERT v2,ಅಂತಾರಾಷ್ಟ್ರೀಯ,ant | aara | asht | reey | a,a | ṁ | t | ā | r | ā | ṣ | ṭ | r | ī | ya,am | tar | astri | ya,antar | asht | riya
+2,XLM-R,ಅಂತ | ಾ | ರಾಷ್ಟ್ರ | ೀಯ,antaa | ra | ash | tree | ya,a | ṁ | t | ārā | ṣṭ | rī | ya,am | ta | rast | riya,antara | sht | riya
+2,mBERT,ಅ | ಂತ | ಾರ | ಾಷ್ಟ್ರೀಯ,antaa | raa | sht | ree | ya,[UNK],am | tara | stri | ya,antara | sht | riy | a
+2,Sarvam-1,ಅಂತ | ಾರಾಷ್ಟ್ರೀಯ,ant | a | ara | ash | tree | ya,a | ṁ(3 bytes) | t | ā(2 bytes) | r | ā(2 bytes) | ṣ(3 bytes) | ṭ(3 bytes) | r | ī(2 bytes) | ya,am | t | ar | ast | ri | ya,ant | ar | ash | t | ri | ya
+2,Ambari-7B v0.1,ಅಂತ | ಾರ | ಾ | ಷ್ಟ | ್ರೀ | ಯ,anta | ara | as | ht | ree | ya,a | ṁ | t | ā | r | ā | ṣ | ṭ | r | ī | ya,amt | ar | ast | riya,ant | ar | as | ht | riya
+2,Kan-LLaMA,ಅಂತಾ | ರಾ | ಷ್ಟ್ | ರ | ೀಯ,an | ta | ara | as | ht | ree | ya,a | ṁ(3 bytes) | t | ā | r | ā | ṣ | ṭ | r | ī | ya,am | tar | ast | riya,ant | ar | as | ht | riya
+2,BLOOM,ಅಂತ | ಾರಾಷ್ಟ್ರೀಯ,anta | ara | as | ht | ree | ya,a | ṁ | t | ār | ā | ṣ | ṭ | rī | ya,am | tar | astr | iya,antar | ash | tri | ya
+2,GPT-4o (o200k),ಅ | ಂತ | ಾರ | ಾಷ್ಟ | ್ರೀಯ,anta | ara | as | ht | re | eya,a | ṁ | t | ār | ā | ṣ | ṭ | r | ī | ya,amt | ar | astr | iya,antar | ash | tr | iya
+2,GPT-4 (cl100k),ಅ(2 bytes) | ಂ(2 bytes) | ತ(2 bytes) | ಾ(2 bytes) | ರ(2 bytes) | ಾ(2 bytes) | ಷ(2 bytes) | ್(2 bytes) | ಟ(2 bytes) | ್(2 bytes) | ರ(2 bytes) | ೀ(2 bytes) | ಯ(2 bytes),anta | ara | as | ht | ree | ya,a | ṁ(3 bytes) | t | ā | r | ā | ṣ(3 bytes) | ṭ(3 bytes) | r | ī | ya,am | tar | ast | ri | ya,antar | ash | tri | ya
+2,Llama-2 (= Ambari-7B v0.2),▁ | ಅ(3 bytes) | ಂ(3 bytes) | ತ(3 bytes) | ಾ(3 bytes) | ರ | ಾ(3 bytes) | ಷ(3 bytes) | ್ | ಟ(3 bytes) | ್ | ರ | ೀ(3 bytes) | ಯ(3 bytes),an | ta | ara | as | ht | ree | ya,a | ṁ(3 bytes) | t | ā | r | ā | ṣ | ṭ | r | ī | ya,am | tar | ast | ri | ya,ant | ar | as | ht | ri | ya
