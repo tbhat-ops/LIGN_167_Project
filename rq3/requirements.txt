@@ -1,0 +1,12 @@
+# Tested on Google Colab (Python 3.12), November 2026
+pandas
+numpy
+matplotlib
+tqdm
+requests
+rapidfuzz
+indic_transliteration
+# Only needed to regenerate Sarvam-1 outputs (GPU recommended); cached outputs are in results/rq3_outputs
+torch
+transformers
+accelerate
