@@ -1,0 +1,31 @@
+word_id,native,spellings,pattern
+72,ಮುಖ್ಯ,"{'mukhya': 7, 'mukya': 6}",aspiration (k vs kh)
+62,ರೀತಿ,"{'reethi': 7, 'reeti': 6}",aspiration (t vs th)
+97,ಮಾರಾಟ,"{'maaraata': 5, 'marata': 5, 'maarata': 4}",vowel length
+36,ತಾರಾ,"{'taaraa': 3, 'taara': 3, 'thaara': 2, 'tara': 2, 'thara': 2, 'tharaa': 2}","vowel length, aspiration(t vs th)"
+54,ಸುಮಾರು,"{'sumaru': 8, 'sumaaru': 6}",vowel length
+30,ಎತ್ತಿತು,"{'ettitu': 2, 'etthithu': 2, 'yethitu': 2, 'etthitthu': 2, 'ethithu': 2, 'yathithu': 1, 'yettithu': 1, 'yettitu': 1, 'etittu': 1}","aspiration (t vs th), initial y, double consonant"
+99,ಪ್ರತಿ,"{'prathi': 9, 'prati': 5}",aspiration (t vs th)
+58,ತಂದೆ,"{'tande': 6, 'thande': 5, 'thandhe': 2}","aspiration(t vs th, d vs dh)"
+10,ಭಕ್ತಿ,"{'bhakti': 6, 'bhakthi': 5, 'bakthi': 2}","aspiration(b vs bh, t vs th)"
+11,ಮಾಡಿದ,"{'madida': 6, 'maadida': 4, 'madidha': 2, 'maadidha': 2}","vowel length, aspiration(d vs dh)"
+6,ಮತ್ತು,"{'mattu': 5, 'matthu': 4, 'mathu': 3, 'muttu': 1}","double consonant, aspiration (t vs th), other(a/u)"
+9,ಕತ್ತಿ,"{'katti': 5, 'katthi': 4, 'kathi': 3, 'kutti': 1}","double consonant, aspiration (t vs th), other (a/u)"
+34,ಮತ್ತೊಂದು,"{'mathondu': 4, 'mattondu': 3, 'matthondu': 3, 'muthondu': 1, 'msthondu': 1, 'mathondhu': 1, 'matthodu': 1}","double consonant, aspiration (t vs th), other(a/u)"
+53,ಪ್ರಮುಖ,"{'pramukha': 9, 'pramuka': 4}",aspiration (k vs kh)
+47,ಏಕೆಂದರೆ,"{'ekendare': 5, 'yekendare': 4, 'ekandare': 2, 'yekandare': 1, 'yekendhare': 1, 'eekendare': 1}","intial y, vowel length, other(a/e)"
+45,ಹೀಗಾಗಿ,"{'heegagi': 6, 'heegaagi': 3, 'hegagi': 3, 'higagi': 1, 'hiigagi': 1}",vowel length
+82,ಸಾಮಾನ್ಯ,"{'samanya': 7, 'saamanya': 4, 'saamaanya': 2, 'samaanya': 1}",vowel length
+18,ಶುದ್ಧ,"{'shuddha': 8, 'shudda': 3, 'shudha': 2}","double consonant, aspiration( d vs dh)"
+23,ಬಳಸುತ್ತಾರೆ,"{'balasuttare': 7, 'balasutthare': 3, 'balasuthare': 2, 'balasutthaare': 1}","double consonant, aspiration(t vs th), vowel length"
+44,ಇದನ್ನು,"{'idannu': 7, 'edannu': 3, 'idhanu': 2, 'iddannu': 1}","aspiration (d vs dh,), double consonant, other(i/e)"
+40,ಬಹುಶಃ,"{'bahushaha': 5, 'bahusha': 5, 'bahushya': 1, 'bhahushaha': 1, 'bhahusha': 1}","aspiration (b vs bh), other (last 2 letters)"
+38,ಬಾರಿಗೆ,"{'barige': 7, 'baarige': 6, 'baariga': 1}","vowel length, other(e/a)"
+98,ಪ್ರಕಾರ,"{'prakara': 7, 'prakaara': 5, 'prakhaara': 1}","vowel length, aspiration( k vs kh)"
+92,ನಾಲ್ಕು,"{'nalku': 7, 'naalku': 5, 'nalcu': 1}","vowel length, other (k/c)"
+74,ಉತ್ತಮ,"{'uttama': 9, 'utthama': 3, 'uthama': 2}","double consonant, aspiration( t vs th)"
+90,ಬೇಕಾದ,"{'bekaada': 6, 'bekada': 5, 'beekaada': 1, 'bekadaa': 1}",vowel length
+69,ಯಾವುದೇ,"{'yavude': 8, 'yaavude': 3, 'yaavudhe': 2, 'yaavudee': 1}","vowel length, aspiration(d vs dh)"
+7,ಬಾಳಿಕೆ,"{'balike': 8, 'baalike': 5, 'baleke': 1}","vowel length, other (i/e)"
+31,ಎಂದು,"{'endu': 8, 'yendu': 5, 'yandu': 1}","initial y, other (a/e)"
+48,ಭೂಮಿಯ,"{'bhoomiya': 7, 'bhumiya': 4, 'bumiya': 1, 'bhomiya': 1}","aspiration (b vs bh), vowel length, other(o/u)"
