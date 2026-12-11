@@ -1,0 +1,13 @@
+system,method,n_words,variation_measure,rho,p
+dictionary,A_by_word,39,norm_entropy,0.0,1.0
+dictionary,A_by_word,39,n_distinct,-0.187,0.255
+dictionary,A_by_word,39,mean_edit,-0.139,0.398
+dictionary,B_typist_spellings,70,norm_entropy,-0.038,0.756
+dictionary,B_typist_spellings,70,n_distinct,-0.194,0.107
+dictionary,B_typist_spellings,70,mean_edit,-0.151,0.211
+sarvam_api:sarvam-105b,A_by_word,25,norm_entropy,0.049,0.816
+sarvam_api:sarvam-105b,A_by_word,25,n_distinct,0.211,0.311
+sarvam_api:sarvam-105b,A_by_word,25,mean_edit,0.216,0.3
+sarvam_api:sarvam-105b,B_typist_spellings,64,norm_entropy,-0.047,0.715
+sarvam_api:sarvam-105b,B_typist_spellings,64,n_distinct,-0.052,0.681
+sarvam_api:sarvam-105b,B_typist_spellings,64,mean_edit,-0.127,0.319

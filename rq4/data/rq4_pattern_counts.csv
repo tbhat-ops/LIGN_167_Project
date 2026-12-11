@@ -1,0 +1,6 @@
+pattern,n_words,share_of_30
+aspiration,20,0.67
+vowel length,15,0.5
+other,11,0.37
+double consonant,8,0.27
+initial y,3,0.1

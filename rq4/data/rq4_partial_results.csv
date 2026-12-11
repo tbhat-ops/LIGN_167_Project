@@ -1,0 +1,34 @@
+tokenizer,measure,partial_rho,p,p_bonferroni
+MuRIL (= kannada-bert),norm_entropy,0.063,0.5367,1.0
+MuRIL (= kannada-bert),n_distinct,0.244,0.0148,0.1628
+MuRIL (= kannada-bert),mean_edit,0.2,0.0475,0.5225
+IndicBERT v2,norm_entropy,0.134,0.187,1.0
+IndicBERT v2,n_distinct,0.321,0.0012,0.0132
+IndicBERT v2,mean_edit,0.294,0.0032,0.0352
+XLM-R,norm_entropy,0.258,0.0099,0.1089
+XLM-R,n_distinct,0.248,0.0135,0.1485
+XLM-R,mean_edit,0.296,0.0029,0.0319
+mBERT,norm_entropy,0.303,0.0023,0.0253
+mBERT,n_distinct,0.199,0.0478,0.5258
+mBERT,mean_edit,0.308,0.0019,0.0209
+Sarvam-1,norm_entropy,0.216,0.032,0.352
+Sarvam-1,n_distinct,0.15,0.1383,1.0
+Sarvam-1,mean_edit,0.237,0.0182,0.2002
+Ambari-7B v0.1,norm_entropy,0.176,0.0811,0.8921
+Ambari-7B v0.1,n_distinct,0.094,0.3564,1.0
+Ambari-7B v0.1,mean_edit,0.164,0.105,1.0
+Kan-LLaMA,norm_entropy,0.265,0.008,0.088
+Kan-LLaMA,n_distinct,0.164,0.1051,1.0
+Kan-LLaMA,mean_edit,0.238,0.0177,0.1947
+Llama-2 (= Ambari-7B v0.2),norm_entropy,0.166,0.1002,1.0
+Llama-2 (= Ambari-7B v0.2),n_distinct,0.111,0.2749,1.0
+Llama-2 (= Ambari-7B v0.2),mean_edit,0.162,0.1096,1.0
+BLOOM,norm_entropy,0.115,0.2571,1.0
+BLOOM,n_distinct,0.211,0.0365,0.4015
+BLOOM,mean_edit,0.238,0.0176,0.1936
+GPT-4 (cl100k),norm_entropy,0.235,0.0192,0.2112
+GPT-4 (cl100k),n_distinct,0.181,0.0727,0.7997
+GPT-4 (cl100k),mean_edit,0.233,0.0203,0.2233
+GPT-4o (o200k),norm_entropy,0.236,0.0185,0.2035
+GPT-4o (o200k),n_distinct,0.155,0.126,1.0
+GPT-4o (o200k),mean_edit,0.158,0.1178,1.0
